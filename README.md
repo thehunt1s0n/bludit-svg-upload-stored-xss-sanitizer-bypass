@@ -16,7 +16,8 @@ Proof:
 
 ## Walkthrough
 
-> Endpoint: POST /admin/ajax/upload-images
+> Endpoint: POST /admin/ajax/upload-images.
+
 > Preconditions: logged in. Execution is browser-dependent.
 
 
