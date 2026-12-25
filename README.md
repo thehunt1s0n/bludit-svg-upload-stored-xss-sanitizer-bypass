@@ -1,0 +1,1 @@
+# bludit-svg-upload-stored-xss-sanitizer-bypass
