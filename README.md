@@ -3,6 +3,7 @@
 
 ## Summary
 
+Bludit 4.0.0-alpha-1 contains a stored cross-site scripting (XSS) vulnerability caused by an incomplete SVG sanitizer. The sanitizeSVG() function in bl-kernel/functions.php, added to fix GHSA-g9j2-xqqj-5h56, only checks for javascript: URLs in the href, action, formaction and src attributes. It does not check the to, from, values and by attributes of SMIL animation elements such as <animate> and <set>, and it does not remove XML processing instructions. An authenticated user with the Author role can upload an SVG through /admin/ajax/upload-images that uses <animate attributeName="xlink:href" to="javascript:..."> to inject a javascript: URL. The file is stored and served from the site origin, and the script runs when a victim opens the SVG and clicks the link.
 
 ## Disclosure & Acknowledgment
 
